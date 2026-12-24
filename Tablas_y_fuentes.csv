@@ -1,0 +1,77 @@
+﻿Tabla;Título;Producto o anexo;Página local;Folio del informe;Fuentes o método;Folios de referencias
+1;Actividad y valor facturado de enero a octubre;P01;1;2;HUHMP, 2026a | HUHMP, 2026b;93
+2;Cargos mensuales y valor facturado por resonancia;P01;2;3;HUHMP, 2026a | HUHMP, 2026b;93
+3;Hitos del contrato 181 y obligaciones de empalme;P01;3;4;HUHMP, 2017a | HUHMP, 2017b;93
+4;Cargos por procedimiento y estudios equivalentes de una sala;P01;4;5;HUHMP, 2026a | HUHMP, 2026b | Sandoval Zambrano, 2026b;93, 101
+5;Producción del primer año por tipo de estudio;P01;5;6;Sandoval Zambrano, 2026b;101
+6;Producción del primer año por ámbito administrativo;P01;5;6;HUHMP, 2026a | HUHMP, 2026b;93
+7;Cobertura del diagnóstico en los cargos de enero a octubre de 2026;P01;6;7;HUHMP, 2026b;93
+8;Datos mínimos para medir la demanda y el acceso;P01;6;7;Sandoval Zambrano, 2026b;101
+9;Coincidencia de las menciones de urgencias;P01;7;8;HUHMP, 2026a | HUHMP, 2026b;93
+10;Cargos con egreso por urgencias según ingreso;P01;7;8;HUHMP, 2026a | HUHMP, 2026b;93
+11;Demanda equivalente y capacidad en los años 1, 5 y 10;P01;8;9;Sandoval Zambrano, 2026b;101
+11A;Registros por estado y ámbito, noviembre de 2025 a octubre de 2026;P01;9;10;HUHMP, 2026f | HUHMP, 2026a | HUHMP, 2026b;93, 94
+11B;Comparación con cobertura común y pruebas de conciliación;P01;10;11;HUHMP, 2026f | HUHMP, 2026a | HUHMP, 2026b;93, 94
+11C;Distribución de los cuatro estados por tipo de estudio y ámbito registrado;P01;11;12;HUHMP, 2026f | Sandoval Zambrano, 2026b;94, 101
+11D;Perfil agregado según la edad registrada en K, año móvil;P01;12;13;HUHMP, 2026f;94
+12;Identificación y antecedentes de la unidad de Neiva;P02;1;14;Gobernación del Huila, 2018 | HUHMP, 2017b | HUHMP, 2018 | HUHMP, 2026e;91, 93, 94
+13;Anuncios de equipos usados excluidos de la valoración;P02;2;15;DOTmed, 2026 | Bimedis, s. f. | Bimedis, 2026a | Bimedis, 2026b;89, 90
+14;Verificaciones previas a una eventual adquisición del activo;P02;3;16;HUHMP, 2017b | Rayos X del Huila, 2017;93, 97
+15;Contratos de equipo y presupuesto independiente de obra;P02;4;17;Colombia Compra Eficiente, 2026c | Colombia Compra Eficiente, 2026e | Hospital San Juan de Dios de Santa Fe de Antioquia, 2025a | Hospital Manuel Uribe Ángel de Envigado, 2025a;88, 89, 92
+16;Diferencias técnicas que impiden equiparar los precios;P02;5;18;Rayos X del Huila, 2017 | Siemens Healthineers, s. f. | Philips, s. f. | Subred Centro Oriente, 2026b;97, 101, 102
+17;Precios de seis proveedores y diferencia relativa frente a la mediana;P02;6;19;Subred Centro Oriente, 2026c;102
+18;Diferencias entre el sondeo, la convocatoria y la adenda;P02;7;20;Subred Centro Oriente, 2026b | Subred Centro Oriente, 2026c | Subred Centro Oriente, 2026a | Colombia Compra Eficiente, 2026e | Subred Centro Oriente, 2026d;89, 102
+19;Precios de referencia en pesos de 2026 y proyección nominal a 2027;P02;8;21;Banco de la República, 2026 | Subred Centro Oriente, 2026c;89, 102
+20;Inversión inicial con provisiones para la sede de Neiva;P02;9;22;Subred Centro Oriente, 2026c | Colombia Compra Eficiente, 2026e | Sandoval Zambrano, 2026b;89, 101, 102
+21;Costos anuales de operación con garantía integral;P02;10;23;Hernandez et al., 2026 | Electrohuila, 2026 | Sandoval Zambrano, 2026b;91, 101
+22;Efecto financiero de las partidas sin cotización en Neiva;P02;17;30;Sandoval Zambrano, 2026b;101
+22A;Valores de referencia y condiciones para sustituirlos en el modelo;P02;18;31;Subred Centro Oriente, 2026c | Banco de la República, 2026 | Colombia Compra Eficiente, 2026e | Sandoval Zambrano, 2026b | HUHMP, 2026f;89, 94, 101, 102
+23;Entradas y controles del libro financiero;P03;1;32;Sandoval Zambrano, 2026b | Subred Centro Oriente, 2026c | HUHMP, 2026a | HUHMP, 2026b;93, 101, 102
+24;Distribución de ingresos y costos en las cinco alternativas;P03;2;33;HUHMP, 2017b | Sandoval Zambrano, 2026b;93, 101
+25;Indicadores financieros por alternativa en el escenario base;P03;3;34;Sandoval Zambrano, 2026b;101
+26;Flujo neto de la E.S.E. en millones de pesos constantes;P03;4;35;Sandoval Zambrano, 2026b | Subred Centro Oriente, 2026a;101, 102
+27;Resultados de la E.S.E. y del aliado con el reparto 62/38;P03;5;36;Sandoval Zambrano, 2026b;101
+27A;Puntos de control para el lector del modelo financiero;P03;6;37;HUHMP, 2026f | HUHMP, 2026a | HUHMP, 2026b | Sandoval Zambrano, 2026b;93, 94, 101
+28;Inversión inicial y valor presente neto de la E.S.E.;P04;1;38;Sandoval Zambrano, 2026b;101
+29;Responsabilidad operativa y financiera por modalidad;P04;2;39;HUHMP, 2017b | Sandoval Zambrano, 2026b;93, 101
+30;Condiciones mínimas para comparar ofertas;P04;3;40;Subred Centro Oriente, 2026a | Hospital Militar Central, 2026 | Sandoval Zambrano, 2026b;92, 101, 102
+31;Umbrales financieros para la negociación;P04;4;41;Sandoval Zambrano, 2026b | Hospital Militar Central, 2026;92, 101
+31A;Condiciones para avanzar o descartar una alternativa;P04;5;42;Sandoval Zambrano, 2026b | HUHMP, 2026f;94, 101
+32;Variables de los tres escenarios operativos;P05;1;43;Sandoval Zambrano, 2026b;101
+33;VPN de la E.S.E. en millones de pesos constantes;P05;1;43;Sandoval Zambrano, 2026b;101
+34;Variación del VPN al modificar una entrada;P05;2;44;Sandoval Zambrano, 2026b;101
+35;Precio de contratos históricos en condiciones comunes de simulación;P05;3;45;Colombia Compra Eficiente, 2026c | Subred Centro Oriente, 2026c | Sandoval Zambrano, 2026b;88, 101, 102
+36;Exposición a meses de baja y alta facturación;P05;3;45;HUHMP, 2026a | HUHMP, 2026b | Sandoval Zambrano, 2026b;93, 101
+37;Caja del primer año por modalidad de operación;P05;4;46;Sandoval Zambrano, 2026b;101
+38;Efecto del canon mensual sobre el VPN a diez años;P05;5;47;Hospital Militar Central, 2026 | Sandoval Zambrano, 2026b;92, 101
+39;Valor presente de compra al sustituir el precio de cada proveedor;P05;6;48;Subred Centro Oriente, 2026c | Sandoval Zambrano, 2026b;101, 102
+40;Sensibilidad del leasing a la tasa de financiación;P05;7;49;Sandoval Zambrano, 2026b;101
+40A;Prueba de ocupación si cada unidad consumiera un ciclo completo;P05;8;50;Sandoval Zambrano, 2026b | HUHMP, 2026f | HUHMP, 2026a | HUHMP, 2026b;93, 94, 101
+41;Riesgos que pueden impedir la prestación;P06;1;51;Sandoval Zambrano, 2026b;101
+42;Controles para el cierre contractual y la liquidación;P06;2;52;HUHMP, 2017b | Sandoval Zambrano, 2026b;93, 101
+43;Controles de capacidad, obra y disponibilidad;P06;3;53;Sandoval Zambrano, 2026b;101
+44;Controles de información, talento humano y caja;P06;4;54;Sandoval Zambrano, 2026b;101
+45;Controles sanitarios, jurídicos y sociales;P06;5;55;Sandoval Zambrano, 2026b | Invima, 2024 | Invima, 2025;94, 101
+46;Cronograma de transición sujeto a confirmación;P06;6;56;HUHMP, 2017a;93
+47;Señales para escalar decisiones de continuidad y financiación;P06;7;57;Sandoval Zambrano, 2026b;101
+47A;Pruebas de continuidad derivadas de los registros de TI;P06;8;58;HUHMP, 2026f | Sandoval Zambrano, 2026b;94, 101
+48;Sustento del concepto preliminar por dimensión;P07;1;59;Sandoval Zambrano, 2026b | SOLSERVING, 2026 | HUHMP, 2026f;94, 101
+49;Decisiones de continuidad que admite la evidencia;P07;2;60;HUHMP, 2018 | HUHMP, 2026e | Hospital San Juan de Dios de Santa Fe de Antioquia, 2025a;92, 93, 94
+50;Composición de la cartera informada a noviembre de 2026;P07;3;61;HUHMP, 2026c;94
+51;Obligaciones que requieren conciliación en el contrato 181;P07;4;62;HUHMP, 2017b | HUHMP, 2017a;93
+52;Necesidades de caja y rentabilidad para el Hospital;P07;5;63;Sandoval Zambrano, 2026b;101
+53;Controles previos a la selección y a la operación;P07;6;64;Acuerdo 011 de 2024 | Resolución 0726 de 2024 | Resolución 2053 de 2025;88, 97, 98
+54;Costos y beneficios incrementales según la MGA;P07;7;65;DNP, 2023 | Resolución 1092 de 2022;90, 97
+55;Comparación de resultados con y sin proyecto;P07;8;66;DNP, 2023 | Resolución 1092 de 2022;90, 97
+56;Indicadores de actividad, disponibilidad y acceso;P07;9;67;HUHMP, 2026b | Sandoval Zambrano, 2026b;93, 101
+57;Indicadores de calidad, cobro y continuidad;P07;10;68;HUHMP, s. f. | Sandoval Zambrano, 2026b;92, 101
+58;Condiciones para mantener, adecuar o ampliar el servicio;P07;11;69;HUHMP, 2026a | HUHMP, 2026b | Sandoval Zambrano, 2026b;93, 101
+59;Soportes para cerrar la evaluación antes de invertir;P07;12;70;Sandoval Zambrano, 2026b;101
+60;Estado de los 26 requerimientos de información;P07;14;72;Sandoval Zambrano, 2026a | Sandoval Zambrano, 2026b | HUHMP, 2026f;94, 101
+60A;Orden propuesto para tomar la decisión;P07;15;73;HUHMP, 2026f | Sandoval Zambrano, 2026b;94, 101
+B1;Identificación de los archivos internos utilizados;B;1;82;HUHMP, 2026a | HUHMP, 2026b | HUHMP, 2026c | HUHMP, 2017a | HUHMP, 2017b | Rayos X del Huila, 2017;93, 94, 97
+B2;Documentos del expediente usados en la comparación;B;2;83;DESur, 2026 | Hospital San Juan de Dios de Santa Fe de Antioquia, 2025a | Hospital Manuel Uribe Ángel de Envigado, 2025a | Hospital Departamental San Antonio de Pitalito, 2016 | HUHMP, 2017c;91, 92, 93
+B3;Controles ejecutados sobre los datos y las fórmulas;B;3;84;Sandoval Zambrano, 2026b | HUHMP, 2026a | HUHMP, 2026b | HUHMP, 2026c;93, 94, 101
+B4;Uso y exclusión de los 33 antecedentes documentales;B;4;85;Hospital San Juan de Dios de Santa Fe de Antioquia, 2025b | Hospital San Juan de Dios de Santa Fe de Antioquia, 2025a | Hospital Manuel Uribe Ángel de Envigado, 2025a | Hospital Manuel Uribe Ángel de Envigado, 2025b | DESur, 2026 | Hospital Departamental San Antonio de Pitalito, 2016 | HUHMP, 2017c;91, 92, 93
+B5;Guía de lectura de los soportes de precios;B;5;86;Colombia Compra Eficiente, 2026b | Colombia Compra Eficiente, 2026c | Colombia Compra Eficiente, 2026d | Colombia Compra Eficiente, 2026e | Colombia Compra Eficiente, 2026a | Subred Centro Oriente, 2026c | Subred Centro Oriente, 2026b | Subred Centro Oriente, 2026a | Hospital Militar Central, 2026;88, 89, 92, 102
+B6;Reglas para repetir la lectura de CONSOLIDADO RESONANCIA.xlsx;B;6;87;HUHMP, 2026f;94
