@@ -1,22 +1,20 @@
-# Resonancia magnética · HUHMP, Neiva
+# Resonancia magnética · Neiva
 
-Consultoría de prefactibilidad del proyecto 271-2026 para SOLSERVING Construcciones S.A.S. Corte documental del 24 de diciembre de 2026. Uso institucional restringido.
+Estudio de prefactibilidad del servicio para el Hospital Universitario Hernando Moncaleano Perdomo de Neiva. Proyecto 271-2026. Edición del 28 de diciembre de 2026.
 
-## Abrir el tablero
+**[Abrir el aplicativo de consulta](https://casz56.github.io/rnm-huhmp-gerencia/?v=281226)**
 
-Descargue el repositorio como ZIP, extraiga la carpeta completa y abra **index.html** en Edge o Chrome. Los enlaces locales funcionan con los archivos en la misma carpeta. La navegación no necesita instalación ni conexión. Los repositorios externos sí requieren internet. GitHub muestra el código fuente en la vista de archivos.
+Abra el enlace privado de la entrega o pegue la clave en la portada. La consulta se abre en el navegador y la clave se retira de la dirección al ingresar. Para volver a abrirla después de recargar, use el enlace original. Conserve el acceso únicamente entre las personas autorizadas.
 
-- **Inicio** resume el concepto, la magnitud de la operación y la ruta de decisión.
-- **Actividad** permite seleccionar el periodo, consultar meses, descargar totales y ensayar la duración del ciclo.
-- **Finanzas** compara cinco alternativas en 19 casos precalculados, incluidos los escenarios base, pesimista y optimista. Para variar los supuestos abra una copia de P03 en Excel. El aplicativo es una fotografía del corte, sin actualización automática desde el libro.
-- **Entregables** reúne las siete piezas, el informe, las matrices y la presentación de 27 diapositivas. El archivo Siete_productos.zip contiene seis PDF y P03 editable.
-- **Fuentes** contiene las 77 referencias del informe, con filtros, folios, vínculos y localizadores.
-- **Presentar** abre un recorrido de nueve pantallas. Avance con las flechas del teclado y cierre con Esc.
+## Guía para la reunión
 
-## Alcance
+- En **Finanzas**, elija 10, 13 o 15 años para comparar los escenarios de tercerización. La comparación de las cinco modalidades mantiene su horizonte de diez años.
+- En **Entregables**, consulte P01 a P07, el modelo de Excel, el informe integrado, las presentaciones y las pruebas de cálculo. Las hojas Plazos y CajaPlazos de P03 documentan el cálculo. Los cambios en Excel no modifican automáticamente el tablero.
+- En **Fuentes**, busque una referencia y el folio correspondiente. El acceso a repositorios externos depende de cada entidad.
+- Use **Presentar** para recorrer las nueve pantallas. El informe desarrolla el concepto en los folios 59, 63 y 73. La comparación está en la lámina 12 de Supervisión y en la 21 de Junta.
 
-Los 9.881 cargos del grupo 8 tienen una unidad de registro distinta de las 9.134 filas de TI y de las 8.348 clasificadas en cuatro estados. Los registros no equivalen automáticamente a personas o estudios únicos. Las cifras de inversión son escenarios de planeación. La recomendación es preparar la continuidad y verificar costos, titularidad, disponibilidad y flujo de caja antes de decidir.
+## Uso institucional
 
-Las fuentes clínicas originales permanecen fuera del repositorio. Los PDF son copias de consulta sin firma. Las imágenes sala.png y control.png son ilustraciones generadas para la presentación. No documentan la sala, el personal ni el equipo de la E.S.E. La marca proviene del membrete aportado.
+El aplicativo entrega las copias de consulta de los documentos tras verificar su integridad. Las copias de descarga directa de esta edición requieren clave de apertura. Para descargar el ZIP y los archivos de datos desde el navegador, entre en el aplicativo. Las imágenes de la sala y de control son ilustraciones.
 
-Mantenga el repositorio privado. No incluya archivos de pacientes, credenciales, bases asistenciales, contratos personales, firmas ni información bancaria. La radicación y el recibo se tramitan por el canal acordado con Supervisión.
+Este repositorio es público. La protección corresponde a la edición del 28 de diciembre y no modifica el estado de versiones anteriores en el historial. Las bases asistenciales de origen, los contratos personales, las firmas, la clave y la documentación interna del consultor quedan fuera de esta publicación.
